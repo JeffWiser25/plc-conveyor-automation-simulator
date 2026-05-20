@@ -1,0 +1,38 @@
+Time,Event
+23:41:59,System started
+23:41:59,Metal item rejected
+23:42:00,Faulty item rejected
+23:42:02,Plastic item accepted
+23:42:03,Metal item rejected
+23:42:05,Plastic item accepted
+23:42:06,Plastic item accepted
+23:42:08,Plastic item accepted
+23:42:09,Plastic item accepted
+23:42:11,Plastic item accepted
+23:42:12,Plastic item accepted
+23:42:14,Metal item rejected
+23:42:15,Plastic item accepted
+23:42:17,Plastic item accepted
+23:42:19,Plastic item accepted
+23:42:20,Metal item rejected
+23:42:22,Plastic item accepted
+23:42:23,Plastic item accepted
+23:42:25,Faulty item rejected
+23:42:26,Plastic item accepted
+23:42:28,Plastic item accepted
+23:42:29,Plastic item accepted
+23:42:31,Faulty item rejected
+23:42:32,Faulty item rejected
+23:42:33,System stopped
+23:42:33,System started
+23:42:33,Plastic item accepted
+23:42:34,Plastic item accepted
+23:42:35,Plastic item accepted
+23:42:35,Faulty item rejected
+23:42:35,Emergency stop pressed
+23:42:37,System reset
+23:42:38,System started
+23:42:38,Metal item rejected
+23:42:40,Plastic item accepted
+23:42:41,Plastic item accepted
+23:42:42,System stopped
